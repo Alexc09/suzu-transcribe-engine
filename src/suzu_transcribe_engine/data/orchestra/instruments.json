@@ -1,0 +1,234 @@
+{
+ "Violin I": {"patches": {
+     "sustain": "Strings - Performance/1st Violins Sustain.sfz",
+     "legato": "Strings - Performance/1st Violins Legato.sfz",
+     "staccato": "Strings - Performance/1st Violins Staccato.sfz",
+     "accent": "Strings - Performance/1st Violins Marcato.sfz",
+     "pizzicato": "Strings - Performance/1st Violins Pizzicato.sfz",
+     "tremolo": "Strings - Performance/1st Violins Tremolo.sfz",
+     "harmonic": "Strings - Performance/1st Violins Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [-6, 2], "level": 0, "step": 4, "shares_chords": true, "harmonics_from": 79,
+   "solo": {"patches": {
+     "sustain": "Strings - Performance/Violin Solo 1 Sustain (looped).sfz",
+     "legato": "Strings - Performance/Violin Solo 1 Legato.sfz",
+     "accent": "Strings - Performance/Violin Solo 1 Marcato (looped).sfz"}, "seat": [-6, 1]}},
+ "Violin II": {"patches": {
+     "sustain": "Strings - Performance/2nd Violins Sustain.sfz",
+     "legato": "Strings - Performance/2nd Violins Legato.sfz",
+     "staccato": "Strings - Performance/2nd Violins Staccato.sfz",
+     "accent": "Strings - Performance/2nd Violins Marcato.sfz",
+     "pizzicato": "Strings - Performance/2nd Violins Pizzicato.sfz",
+     "tremolo": "Strings - Performance/2nd Violins Tremolo.sfz",
+     "harmonic": "Strings - Performance/2nd Violins Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [-3, 4], "level": -1.5, "step": 4, "shares_chords": true, "harmonics_from": 79,
+   "solo": {"patches": {
+     "sustain": "Strings - Performance/Violin Solo 2 Sustain.sfz",
+     "legato": "Strings - Performance/Violin Solo 2 Legato.sfz",
+     "accent": "Strings - Performance/Violin Solo 2 Marcato.sfz"}, "seat": [-3, 3]}},
+ "Viola": {"patches": {
+     "sustain": "Strings - Performance/Violas Sustain.sfz",
+     "legato": "Strings - Performance/Violas Legato.sfz",
+     "staccato": "Strings - Performance/Violas Staccato.sfz",
+     "accent": "Strings - Performance/Violas Marcato.sfz",
+     "pizzicato": "Strings - Performance/Violas Pizzicato.sfz",
+     "tremolo": "Strings - Performance/Violas Tremolo.sfz",
+     "harmonic": "Strings - Performance/Violas Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [3, 4], "level": -2, "step": 4, "shares_chords": true, "harmonics_from": 67,
+   "solo": {"patches": {
+     "sustain": "Strings - Performance/Viola Solo Sustain.sfz",
+     "legato": "Strings - Performance/Viola Solo Legato.sfz",
+     "accent": "Strings - Performance/Viola Solo Marcato.sfz"}, "seat": [3, 3]}},
+ "Violoncello": {"patches": {
+     "sustain": "Strings - Performance/Celli Sustain.sfz",
+     "legato": "Strings - Performance/Celli Legato.sfz",
+     "staccato": "Strings - Performance/Celli Staccato.sfz",
+     "accent": "Strings - Performance/Celli Marcato.sfz",
+     "pizzicato": "Strings - Performance/Celli Pizzicato.sfz",
+     "tremolo": "Strings - Performance/Celli Tremolo.sfz",
+     "harmonic": "Strings - Performance/Celli Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [6, 2], "level": -1, "step": 4, "shares_chords": true, "harmonics_from": 67,
+   "solo": {"patches": {
+     "sustain": "Strings - Performance/Cello Solo Sustain.sfz",
+     "legato": "Strings - Performance/Cello Solo Legato.sfz",
+     "accent": "Strings - Performance/Cello Solo Marcato.sfz"}, "seat": [6, 1]}},
+ "Double Bass": {"patches": {
+     "sustain": "Strings - Performance/Basses Sustain.sfz",
+     "legato": "Strings - Performance/Basses Legato.sfz",
+     "staccato": "Strings - Performance/Basses Staccato.sfz",
+     "accent": "Strings - Performance/Basses Marcato.sfz",
+     "pizzicato": "Strings - Performance/Basses Pizzicato.sfz",
+     "tremolo": "Strings - Performance/Basses Tremolo.sfz"},
+   "seat": [9, 4], "level": -2, "step": 4, "shares_chords": true,
+   "solo": {"patches": {
+     "sustain": "Strings - Performance/Bass Solo Sustain.sfz",
+     "legato": "Strings - Performance/Bass Solo Legato.sfz",
+     "accent": "Strings - Performance/Bass Solo Marcato.sfz"}, "seat": [9, 3]}},
+ "Solo Violin": {"patches": {
+     "sustain": "Strings - Performance/Violin Solo 1 Sustain (looped).sfz",
+     "legato": "Strings - Performance/Violin Solo 1 Legato.sfz",
+     "staccato": "Strings - Performance/Violin Solo 1 Staccato.sfz",
+     "accent": "Strings - Performance/Violin Solo 1 Marcato (looped).sfz",
+     "pizzicato": "Strings - Performance/Violin Solo 1 Pizzicato.sfz",
+     "harmonic": "Strings - Performance/Violin Solo 1 Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [-1.5, 0], "level": -1, "step": 3.5, "shares_chords": true, "harmonics_from": 79},
+ "Solo Violoncello": {"patches": {
+     "sustain": "Strings - Performance/Cello Solo Sustain.sfz",
+     "legato": "Strings - Performance/Cello Solo Legato.sfz",
+     "staccato": "Strings - Performance/Cello Solo Staccato.sfz",
+     "accent": "Strings - Performance/Cello Solo Marcato.sfz",
+     "pizzicato": "Strings - Performance/Cello Solo Pizzicato.sfz",
+     "harmonic": "Strings - Performance/Cello Solo Harmonics.sfz"},
+   "shift": {"harmonic": -24}, "seat": [1.5, 0], "level": -1, "step": 3.5, "shares_chords": true, "harmonics_from": 67},
+ "Piccolo": {"patches": {
+     "sustain": "Woodwinds - Performance/Piccolo Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Piccolo Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Piccolo Solo Staccato.sfz",
+     "accent": "Woodwinds - Performance/Piccolo Solo Marcato (looped, decay).sfz"},
+   "seat": [-2.5, 7], "level": -5, "step": 3.5, "steadier": 1},
+ "Flute": {"patches": {
+     "sustain": "Woodwinds - Performance/Flute Solo 1 Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Flute Solo 1 Legato.sfz",
+     "staccato": "Woodwinds - Performance/Flute Solo 1 Staccato.sfz",
+     "accent": "Woodwinds - Performance/Flute Solo 1 Marcato (looped, decay).sfz"},
+   "seat": [-1.5, 7], "level": -4, "step": 3.5, "steadier": 1},
+ "Alto Flute": {"patches": {
+     "sustain": "Woodwinds - Performance/Alto Flute Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Alto Flute Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Alto Flute Solo Staccato.sfz",
+     "accent": "Woodwinds - Performance/Alto Flute Solo Marcato (looped, decay).sfz"},
+   "seat": [-3, 7], "level": -5, "step": 3.5, "steadier": 1},
+ "Oboe": {"patches": {
+     "sustain": "Woodwinds - Performance/Oboe Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Oboe Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Oboe Solo Staccato.sfz"},
+   "seat": [1.5, 7], "level": -4, "step": 3.5},
+ "English Horn": {"patches": {
+     "sustain": "Woodwinds - Performance/Cor Anglais Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Cor Anglais Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Cor Anglais Solo Staccato.sfz"},
+   "seat": [2.5, 7], "level": -4, "step": 3.5, "steadier": 0.9},
+ "Clarinet in Bb": {"patches": {
+     "sustain": "Woodwinds - Performance/Clarinet Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Clarinet Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Clarinet Solo Staccato.sfz"},
+   "seat": [-1.5, 9], "level": -4, "step": 3.5},
+ "Bass Clarinet": {"patches": {
+     "sustain": "Woodwinds - Performance/Bass Clarinet Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Bass Clarinet Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Bass Clarinet Solo Staccato.sfz"},
+   "seat": [-3, 9], "level": -5, "step": 3.5},
+ "Bassoon": {"patches": {
+     "sustain": "Woodwinds - Performance/Bassoon Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Bassoon Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Bassoon Solo Staccato.sfz"},
+   "seat": [1.5, 9], "level": -4, "step": 3.5},
+ "Contrabassoon": {"patches": {
+     "sustain": "Woodwinds - Performance/Contrabassoon Solo Sustain (looped, decay).sfz",
+     "legato": "Woodwinds - Performance/Contrabassoon Solo Legato.sfz",
+     "staccato": "Woodwinds - Performance/Contrabassoon Solo Staccato.sfz"},
+   "seat": [3, 9], "level": -5, "step": 3.5},
+ "Horn in F": {"patches": {
+     "sustain": "Brass - Performance/Horn Solo Sustain (looped, decay).sfz",
+     "legato": "Brass - Performance/Horn Solo Legato.sfz",
+     "staccato": "Brass - Performance/Horn Solo Staccato.sfz",
+     "accent": "Brass - Performance/Horn Solo Marcato (looped, decay).sfz"},
+   "seat": [-5, 10], "level": -4, "step": 4.5},
+ "Trumpet in Bb": {"patches": {
+     "sustain": "Brass - Performance/Trumpet Solo Sustain (looped, decay).sfz",
+     "legato": "Brass - Performance/Trumpet Solo Legato.sfz",
+     "staccato": "Brass - Performance/Trumpet Solo Staccato.sfz",
+     "accent": "Brass - Performance/Trumpet Solo Marcato (looped, decay).sfz"},
+   "seat": [2, 11], "level": -2, "step": 4.5},
+ "Trombone": {"patches": {
+     "sustain": "Brass - Performance/Tenor Trombone Solo Sustain (looped, decay).sfz",
+     "legato": "Brass - Performance/Tenor Trombone Solo Legato.sfz",
+     "staccato": "Brass - Performance/Tenor Trombone Solo Staccato.sfz",
+     "accent": "Brass - Performance/Tenor Trombone Solo Marcato (looped, decay).sfz"},
+   "seat": [4.5, 11], "level": -2.5, "step": 4.5},
+ "Bass Trombone": {"patches": {
+     "sustain": "Brass - Performance/Bass Trombone Solo Sustain (looped, decay).sfz",
+     "legato": "Brass - Performance/Bass Trombone Solo Legato.sfz",
+     "staccato": "Brass - Performance/Bass Trombone Solo Staccato.sfz",
+     "accent": "Brass - Performance/Bass Trombone Solo Marcato (looped, decay).sfz"},
+   "seat": [6, 11], "level": -2.5, "step": 4.5},
+ "Tuba": {"patches": {
+     "sustain": "Brass - Performance/Tuba Sustain (looped).sfz",
+     "legato": "Brass - Performance/Tuba Legato.sfz",
+     "staccato": "Brass - Performance/Tuba Staccato.sfz",
+     "accent": "Brass - Performance/Tuba Marcato (looped).sfz"},
+   "seat": [7, 11], "level": -2.5, "step": 4.5},
+ "Timpani": {"patches": {
+     "hit": "Percussion/Timpani.sfz@36-48",
+     "roll": "Percussion/Timpani.sfz@60-72"},
+   "shift": {"hit": -12, "roll": 12}, "seat": [1, 13], "level": -1, "step": 4.5},
+ "Glockenspiel": {"patches": {
+     "hit": "Percussion/Glockenspiel.sfz"},
+   "seat": [-5, 13], "level": -7, "step": 4, "shift": {"hit": -24}},
+ "Xylophone": {"patches": {
+     "hit": "Percussion/Xylophone.sfz"},
+   "seat": [-4, 13], "level": -5, "step": 4, "shift": {"hit": -24}},
+ "Vibraphone": {"patches": {
+     "hit": "Percussion/Vibraphone.sfz"},
+   "seat": [-6, 12], "level": -6, "step": 4},
+ "Marimba": {"patches": {
+     "hit": "Percussion/Marimba Hits.sfz",
+     "roll": "Percussion/Marimba Rolls.sfz"},
+   "seat": [-5, 12], "level": -5, "step": 4},
+ "Tubular Bells": {"patches": {
+     "hit": "Percussion/Chimes.sfz"},
+   "seat": [-3, 13], "level": -5, "step": 4, "shift": {"hit": -12}},
+ "Crotales": {"patches": {
+     "hit": "Percussion/Crotales.sfz"},
+   "seat": [-4, 13], "level": -8, "step": 4},
+ "Harp": {"patches": {
+     "hit": "Concert Harp.sfz"},
+   "seat": [-8, 6], "level": -4, "step": 4},
+ "Piano": {"patches": {
+     "hit": "Grand Piano/Grand Piano.sfz"},
+   "seat": [-7, 8], "level": -3, "step": 4},
+ "Celesta": {"patches": {
+     "hit": "Percussion/Celeste.sfz"},
+   "seat": [-7, 7], "level": -7, "step": 4},
+ "Organ": {"patches": {
+     "sustain": "Organ/Great - Open Diapason 8ft.sfz+Organ/Great - Principal 4ft.sfz"},
+   "seat": [0, 14], "level": -2, "step": 3},
+ "Soprano": {"patches": {
+     "sustain": "Chorus - Performance/Mixed Chorus.sfz"},
+   "seat": [-5, 14], "level": -2, "step": 4},
+ "Alto": {"patches": {
+     "sustain": "Chorus - Performance/Mixed Chorus.sfz"},
+   "seat": [-2, 14], "level": -2, "step": 4},
+ "Tenor": {"patches": {
+     "sustain": "Chorus - Performance/Mixed Chorus.sfz"},
+   "seat": [2, 14], "level": -2, "step": 4},
+ "Bass": {"patches": {
+     "sustain": "Chorus - Performance/Mixed Chorus.sfz"},
+   "seat": [5, 14], "level": -2, "step": 4},
+ "Snare Drum": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [-1, 13], "level": -3, "step": 4.5, "key": 39, "roll_key": 40},
+ "Bass Drum": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [-2, 13], "level": -1, "step": 4.5, "key": 38},
+ "Cymbals": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [0, 13], "level": -1, "step": 4.5, "key": 45, "roll_key": 42},
+ "Suspended Cymbal": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [0, 13], "level": -5, "step": 4.5, "key": 45, "roll_key": 44},
+ "Tam-tam": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [3, 13], "level": -2, "step": 4.5, "key": 68},
+ "Triangle": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [2, 13], "level": -9, "step": 4.5, "key": 57, "roll_key": 58},
+ "Tambourine": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [2, 13], "level": -6, "step": 4.5, "key": 52},
+ "Wind Chimes": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [-6, 13], "level": -8, "step": 4.5, "key": 46},
+ "Shaker": {"patches": {
+     "hit": "Percussion/All Unpitched Percussion.sfz"},
+   "seat": [3, 13], "level": -9, "step": 4.5, "key": 64}
+}

@@ -1,0 +1,37 @@
+{
+ "render": {
+  "mp3_kbit_per_second": 192,
+  "mp3_peak_db": -1.0,
+  "mp3_peak_may_be_off_db": 0.3,
+  "orchestra": {
+   "human": {
+    "strengths": {
+     "phrases": 1,
+     "solo_strings": 1,
+     "melody_lead": 1
+    },
+    "phrases": {
+     "rest_quarters": 0.5,
+     "long_note_quarters": 2,
+     "least_quarters": 4,
+     "most_quarters": 8,
+     "shortest_quarters": 2,
+     "arch_db": 3,
+     "peak_at": 0.6,
+     "hairpins_lead_from_share": 0.33,
+     "arch_share_under_hairpins": 0.5,
+     "high_db_per_octave": 2,
+     "high_most_db": 1.2,
+     "breath_share": 0.12,
+     "breath_most_seconds": 0.1
+    },
+    "solo_strings": {
+     "db": -10
+    },
+    "melody_lead": {
+     "seconds": 0.02
+    }
+   }
+  }
+ }
+}

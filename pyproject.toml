@@ -1,0 +1,28 @@
+[project]
+name = "suzu-transcribe-engine"
+version = "0.1.0"
+description = "Makes the MP3 of a MusicXML score with the same orchestra sound as the transcription site"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+# the same versions as the site: other versions can change the last bits of the sound
+dependencies = ["numpy==2.5.5", "scipy==1.18.1"]
+
+[project.scripts]
+suzu-transcribe-engine = "suzu_transcribe_engine.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/suzu_transcribe_engine"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 115
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
