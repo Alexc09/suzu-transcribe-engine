@@ -123,7 +123,8 @@ class Orchestra:
             jobs = []
             if self.lacking:
                 jobs.append(pool.submit(seat, self.played_by_musescore(musescore, longest_seconds), lacking.SEAT))
-            parts = [(player, [(run, f"{part.id}-{number}-{index}") for index, run in enumerate(player.plan())])
+            # file names hold only numbers, never a name from the score, which could hold "../"
+            parts = [(player, [(run, f"part-{number}-{index}") for index, run in enumerate(player.plan())])
                      for number, (part, player) in enumerate(self.players)]
             for player, runs in sorted(parts, key=lambda pair: -len(pair[1])):  # the longest work first
                 sounds = itertools.chain(*[self.played(player, *run) for run in runs])
